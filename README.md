@@ -1,5 +1,8 @@
 # 🇹🇷 İŞKUR Next - Yeni Nesil İstihdam ve Kariyer Platformu
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![İŞKUR Next Banner](static/img/banner.png)
 
 [![Durum](https://img.shields.io/badge/Durum-Aktif%20Geliştirme-blue?style=for-the-badge&logo=git)](https://github.com/bahattinyunus/opensource-job-portal)
